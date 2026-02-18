@@ -1,0 +1,58 @@
+/* =========================================
+   EyeCare Custom Styles
+   (Used alongside Tailwind CSS)
+========================================= */
+
+/* 1. Import a modern, clean UI Font (Inter) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Apply the font to the whole page */
+body {
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* 2. Custom Animations */
+.fade-in {
+    animation: fadeIn 0.5s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px); /* Adds a slight upward sliding effect */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 3. Custom Scrollbar for a polished app feel */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f9fafb; /* Matches Tailwind gray-50 */
+}
+
+::-webkit-scrollbar-thumb {
+    background: #d1d5db; /* Matches Tailwind gray-300 */
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #9ca3af; /* Matches Tailwind gray-400 */
+}
+
+/* 4. Form Input Focus Enhancements */
+input:focus {
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2); /* Soft blue glow on focus */
+}
+
+/* 5. Smooth transitions for all interactive elements */
+button, a, input {
+    transition: all 0.2s ease-in-out;
+}
